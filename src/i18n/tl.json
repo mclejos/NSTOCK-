@@ -1,0 +1,441 @@
+{
+  "app": {
+    "name": "NStock",
+    "branch": "Your Daily Bread — The Grove",
+    "prototypeRibbon": "Prototype: kunwaring datos lang",
+    "decisionSupport": "Gabay lang sa pagpapasya — hindi awtomatikong umo-order.",
+    "loading": "Naglo-load...",
+    "retry": "Subukan ulit",
+    "cancel": "Kanselahin",
+    "save": "I-save",
+    "saving": "Sine-save...",
+    "confirm": "Kumpirmahin",
+    "delete": "Tanggalin",
+    "edit": "I-edit",
+    "add": "Idagdag",
+    "close": "Isara",
+    "back": "Bumalik",
+    "search": "Hanapin",
+    "filter": "Salain",
+    "all": "Lahat",
+    "today": "Ngayon",
+    "logout": "Mag-logout",
+    "noData": "Wala pang datos sa ngayon.",
+    "comingSoon": "Malapit na sa full version"
+  },
+  "nav": {
+    "dashboard": "Home",
+    "forecast": "Tantiya",
+    "reorder": "Order",
+    "stock": "Stock",
+    "upload": "Upload",
+    "alerts": "Alerto",
+    "report": "Ulat",
+    "settings": "Settings",
+    "more": "Iba pa",
+    "retrain": "I-retrain ang Model",
+    "users": "Mga User",
+    "audit": "Audit Log"
+  },
+  "roles": {
+    "admin": "May-ari (Admin)",
+    "manager": "Manager",
+    "staff": "Cafe Staff"
+  },
+  "status": {
+    "low": "Mababa",
+    "normal": "Sakto",
+    "high": "Marami",
+    "projectedLow": "Malapit nang maubos",
+    "pending": "Naghihintay",
+    "approved": "Aprubado",
+    "edited": "Binago",
+    "dismissed": "Hindi muna",
+    "active": "Aktibo",
+    "inactive": "Deactivated"
+  },
+  "confidence": {
+    "high": "Mataas ang kumpiyansa",
+    "medium": "Katamtamang kumpiyansa",
+    "low": "Mababang kumpiyansa"
+  },
+  "weather": {
+    "label": "Panahon",
+    "sunny": "Maaraw",
+    "cloudy": "Maulap",
+    "rainy": "Maulan (+10%)"
+  },
+  "login": {
+    "title": "Maligayang pagdating sa NStock",
+    "subtitle": "Malinaw na pagtatantiya ng sangkap para sa Your Daily Bread, The Grove",
+    "username": "Username",
+    "password": "Password",
+    "usernamePlaceholder": "Ilagay ang username",
+    "passwordPlaceholder": "Ilagay ang password",
+    "showPassword": "Ipakita ang password",
+    "hidePassword": "Itago ang password",
+    "signIn": "Mag-sign In",
+    "signingIn": "Nag-sa-sign in...",
+    "demoAccounts": "Pindutin para gamitin ang demo account:",
+    "deactivatedChip": "deactivated (test error)",
+    "errors": {
+      "emptyFields": "Pakilagay ang username at password.",
+      "invalidCredentials": "Mali ang username o password. May {remaining} pagsubok pang natitira.",
+      "deactivated": "Naka-deactivate ang account na ito. Makipag-ugnayan sa may-ari.",
+      "lockedOut": "Masyadong maraming maling pagsubok. Maghintay ng {seconds}s bago subukan ulit."
+    }
+  },
+  "session": {
+    "warningTitle": "Nandiyan ka pa ba?",
+    "warningBody": "Para sa seguridad, awtomatikong mag-sa-sign out sa loob ng {seconds} segundo.",
+    "staySignedIn": "Manatiling naka-login",
+    "signOutNow": "Mag-logout na",
+    "expiredToast": "Na-logout ka dahil matagal na walang galaw."
+  },
+  "network": {
+    "offlineBanner": "Walang internet. Ise-save muna at isi-sync kapag online na.",
+    "queuedCount": "{count} pagbabago ang naghihintay ma-sync",
+    "syncedToast": "Online na ulit! Na-sync ang {count} pagbabago.",
+    "cantReachTitle": "Hindi makakonekta sa server",
+    "cantReachBody": "Hindi maabot ang NStock ngayon. Suriin ang koneksyon o subukan ulit.",
+    "serverError": "Nagka-error sa server (500). Hindi na-save at ibinalik sa dati.",
+    "timeoutError": "Masyadong matagal ang tugon ng server. Pakisubukan ulit.",
+    "queuedSaveToast": "Na-save habang offline — isi-sync kapag online na."
+  },
+  "dashboard": {
+    "greeting": "Kumusta, {name}",
+    "admin": {
+      "title": "Buod ng May-ari",
+      "lowStockKpi": "Mababang Stock",
+      "accuracyKpi": "Katumpakan",
+      "wasteKpi": "Nasayang (7 araw)",
+      "usersKpi": "Aktibong User",
+      "stockSummary": "Lagay ng mga Sangkap",
+      "adminShortcuts": "Gamit ng May-ari",
+      "retrainDesc": "Tingnan ang WAPE at i-update ang pattern",
+      "usersDesc": "Magdagdag ng staff, palitan ang role",
+      "auditDesc": "Tingnan ang lahat ng galaw sa NStock"
+    },
+    "manager": {
+      "title": "Dashboard ng Manager",
+      "bakingPlan": "Plano sa Pagbe-bake Ngayon",
+      "ingredientStatus": "Lagay ng mga Sangkap",
+      "topAlerts": "Pangunahing Alerto",
+      "bestSellers": "Pinakamabenta (7 araw)",
+      "slowMovers": "Mabagal Mabenta (7 araw)",
+      "forecastVsActual": "Tantiya vs Aktwal (14 araw)",
+      "viewAllAlerts": "Tingnan lahat ng alerto",
+      "pcs": "piraso",
+      "batches": "{count} batch"
+    },
+    "staff": {
+      "title": "Home ng Cafe Staff",
+      "quickActions": "Mabilis na Gawain",
+      "recordStock": "Itala ang Stock at Natirang Tinapay",
+      "recordStockDesc": "Magbilang ng stock, natira, o bagong delivery",
+      "uploadSales": "Mag-upload ng Sales Report",
+      "uploadSalesDesc": "Mag-import ng CSV o mag-sync sa POS",
+      "viewAlerts": "Tingnan ang Mga Alerto",
+      "viewAlertsDesc": "Suriin kung aling sangkap ang kulang",
+      "bakingPlanReadOnly": "Plano sa Pagbe-bake Ngayon (Tingnan lang)"
+    }
+  },
+  "forecast": {
+    "title": "Tantiya ng Sangkap",
+    "subtitle": "7-araw na pangangailangan at malinaw na paliwanag",
+    "selectIngredient": "Pumili ng sangkap",
+    "disclaimer": "Ang tantiya ay gabay lamang, hindi garantiya.",
+    "chartTitle": "7-Araw na Kailangan ({unit})",
+    "dailyTableTitle": "Araw-araw na Kailangan",
+    "colDate": "Petsa",
+    "colNeed": "Kailangan",
+    "colProjected": "Matitira",
+    "colFactors": "Mga Salik",
+    "whyTitle": "Bakit ganito ang tantiya?",
+    "stockMathLabel": "Kwenta ng stock",
+    "stockMathValue": "May {stock} {unit} (+{incoming} darating), kailangan ng {need} {unit} hanggang {day}.",
+    "noStockOut": "Sapat ang stock ({stock} {unit}) para sa susunod na 7 araw.",
+    "orderAdvice": "Umorder ng {packs} {packLabel} ({qty} {unit}) ng {ingredient} bago ang {buyBy} dahil {reasons}, at hanggang {stockOutDay} na lang aabot ang stock.",
+    "healthyAdvice": "Sapat ang stock ng {ingredient} sa susunod na 7 araw. Mga aktibong salik: {reasons}.",
+    "normalDemand": "normal ang benta ayon sa karaniwang linggo",
+    "factors": {
+      "payday": "Sweldo +{pct}%",
+      "weekend": "Weekend +{pct}%",
+      "holiday": "Holiday +{pct}%",
+      "special": "Espesyal na Araw +{pct}%",
+      "rainy": "Ulan +{pct}%"
+    },
+    "notEnoughDataTitle": "Kulang pa ang datos ng benta",
+    "notEnoughDataBody": "Kailangan ng NStock ng hindi bababa sa 14 araw ng benta para makagawa ng maayos na tantiya. Mag-upload ng sales report o mag-sync mula sa POS.",
+    "goToUpload": "Mag-upload ng Sales Report",
+    "lowConfidenceWarning": "Mababang kumpiyansa: kulang ang kasaysayan, may puwang, o may kamakailang mali sa upload. Suriin muna bago umorder."
+  },
+  "reorder": {
+    "title": "Listahan ng Oorderin",
+    "subtitle": "Suriin at magpasya — hindi awtomatikong umo-order ang NStock.",
+    "emptyTitle": "Kumpleto ang stock!",
+    "emptyBody": "Walang kailangang i-order sa ngayon batay sa stock at 7-araw na pangangailangan.",
+    "suggestedQty": "Mungkahing dami",
+    "buyBy": "Bilhin bago",
+    "estCost": "Tantiyang halaga",
+    "approve": "Aprubahan",
+    "edit": "Baguhin",
+    "dismiss": "Hindi muna",
+    "approveTitle": "Aprubahan ang Order?",
+    "approveBody": "Kumpirmahin ang {qty} {unit} ({packs} {packLabel}) ng {ingredient} bago ang {buyBy}? Tandaang ikaw pa rin ang tatawag sa supplier.",
+    "editTitle": "Baguhin ang Order",
+    "editQtyLabel": "Dami ({unit})",
+    "editDateLabel": "Petsa ng pagbili",
+    "dismissTitle": "Huwag Muna Umorder",
+    "dismissBody": "Ilagay ang dahilan kung bakit hindi muna oorder ng {ingredient}.",
+    "dismissReasonLabel": "Dahilan",
+    "dismissReasonPlaceholder": "hal., Nakabili na sa palengke, Walang promo",
+    "dismissedReason": "Hindi muna: {reason}",
+    "toasts": {
+      "approved": "Naaprubahan ang order para sa {ingredient}.",
+      "edited": "Nabago ang order para sa {ingredient}.",
+      "dismissed": "Hindi muna in-order ang {ingredient}."
+    }
+  },
+  "stock": {
+    "title": "Stock at Natirang Tinapay",
+    "tabs": {
+      "count": "Bilang",
+      "leftovers": "Natirang Tinapay",
+      "deliveries": "Mga Delivery"
+    },
+    "count": {
+      "selectIngredient": "Sangkap",
+      "systemStock": "Stock sa system",
+      "newCount": "Aktwal na bilang ({unit})",
+      "reason": "Dahilan ng pagkakaiba",
+      "reasonPlaceholder": "hal., Bagong bilang, natapon, hindi naisulat",
+      "submit": "I-update ang Stock",
+      "varianceTitle": "Malaking Pagkakaiba ({pct}%)",
+      "varianceBody": "Ang bilang mo ({newVal} {unit}) ay naiiba nang mahigit 30% sa system ({oldVal} {unit}). Kumpirmahin at siguraduhing may malinaw na dahilan.",
+      "eggDecimalWarn": "Karaniwang buo ang bilang ng itlog. Pakisuri kung tama ang may butal.",
+      "success": "Na-update ang stock ng {ingredient}."
+    },
+    "leftovers": {
+      "product": "Tinapay / Produkto",
+      "qty": "Dami (piraso)",
+      "date": "Petsa",
+      "reason": "Dahilan",
+      "reasons": {
+        "unsold": "Hindi nabenta sa pagsasara",
+        "burnt": "Nasunog",
+        "expired": "Luma / panis na",
+        "dropped": "Nahulog / nasira"
+      },
+      "submit": "Itala ang Natira",
+      "recentTitle": "Mga Kamakailang Natirang Tinapay",
+      "success": "Naitala ang {qty} pirasong natirang {product}."
+    },
+    "deliveries": {
+      "ingredient": "Sangkap",
+      "qty": "Daming dumating ({unit})",
+      "date": "Petsa ng delivery",
+      "supplier": "Supplier (opsyonal)",
+      "supplierPlaceholder": "hal., Manila Flour Mills",
+      "submit": "Itala ang Delivery",
+      "recentTitle": "Mga Kamakailan at Darating na Delivery",
+      "success": "Naitala ang delivery ng {qty} {unit} {ingredient}."
+    }
+  },
+  "upload": {
+    "title": "Mag-upload ng Sales Report",
+    "subtitle": "Mag-import ng CSV o mag-sync mula sa POS",
+    "posSyncTitle": "Mabilis na POS Sync",
+    "posSyncDesc": "Kunin ang benta ngayong araw mula sa POS ng The Grove.",
+    "posSyncBtn": "Mag-sync mula sa POS",
+    "posSyncing": "Kumokonekta sa POS...",
+    "posSyncSuccess": "Na-sync ang {count} tala ng benta mula sa POS.",
+    "posSyncFailed": "Hindi makakonekta sa POS. Pakigamit na lang ang pag-upload ng CSV report.",
+    "dropzoneTitle": "Pindutin para pumili ng CSV file",
+    "dropzoneHint": "Mga kolum: date, product, qty · Hanggang 2 MB",
+    "downloadSample": "I-download ang tamang sample CSV",
+    "downloadBroken": "I-download ang sirang sample CSV (demo)",
+    "previewTitle": "Silip bago i-import",
+    "validRows": "{count} tamang linya",
+    "errorRows": "{count} linyang may mali",
+    "rowNum": "Linya",
+    "errorCol": "Problema",
+    "confirmImport": "Kumpirmahin ang Import ({count} linya)",
+    "importValidOnly": "I-import ang Tama Lang ({count})",
+    "importSuccess": "Matagumpay na na-import ang {count} tala ng benta.",
+    "errors": {
+      "wrongType": "Maling uri ng file. .csv file lang ang tinatanggap.",
+      "emptyFile": "Walang laman ang CSV file na ito.",
+      "tooLarge": "Lampas sa 2 MB ang laki ng file.",
+      "missingColumns": "Kulang ang mga kolum: {cols}. Kailangan: date, product, qty.",
+      "badDate": "Maling petsa (gamitin ang YYYY-MM-DD).",
+      "badQty": "Dapat buong numero at hindi negatibo ang dami.",
+      "unknownProduct": "Hindi kilalang produkto: \"{name}\".",
+      "duplicateRow": "Dobleng tala para sa {date} at {product}."
+    }
+  },
+  "alerts": {
+    "title": "Mga Alerto",
+    "markAllRead": "Nabasa na lahat",
+    "markRead": "Nabasa na",
+    "emptyTitle": "Walang alerto sa napiling filter",
+    "emptyBody": "Maayos ang lagay ng mga sangkap sa kusina.",
+    "filters": {
+      "all": "Lahat",
+      "low_now": "Mababa Ngayon",
+      "projected_low": "Malapit Maubos",
+      "excess": "Sobra"
+    },
+    "messages": {
+      "lowNow": "Mababa na ang {ingredient} ({stock} {unit}, min {min} {unit}).",
+      "projectedLow": "Kulang na ang {ingredient} sa {day} (kailangan {need} {unit}).",
+      "excess": "Sobra ang stock ng {ingredient} ({stock} {unit}, max {max} {unit})."
+    }
+  },
+  "report": {
+    "title": "Arawang Ulat",
+    "selectDate": "Petsa ng ulat",
+    "exportBtn": "I-export PDF / CSV",
+    "exportToast": "Malapit na sa full version — magda-download ng PDF/CSV.",
+    "salesByProduct": "Benta Bawat Produkto",
+    "totalRevenue": "Tantiyang Kabuuang Benta",
+    "leftoversWaste": "Natirang Tinapay at Nasayang",
+    "stockStatuses": "Lagay ng mga Sangkap",
+    "alertsTriggered": "Mga Aktibong Alerto",
+    "forecastAccuracy": "Katumpakan ng Tantiya vs Aktwal",
+    "noSalesForDate": "Walang naitalang benta sa petsang ito.",
+    "noLeftoversForDate": "Walang naitalang natira sa petsang ito."
+  },
+  "settings": {
+    "title": "Settings ng Panaderya",
+    "tabs": {
+      "recipes": "Mga Recipe",
+      "events": "Sweldo at Holiday",
+      "thresholds": "Mga Limit",
+      "products": "Mga Produkto"
+    },
+    "recipes": {
+      "selectProduct": "Produkto",
+      "yieldLabel": "Dami bawat batch (pcs)",
+      "qtyPerUnit": "Dami bawat piraso ({unit})",
+      "saved": "Na-update ang recipe ng {product}."
+    },
+    "events": {
+      "addEvent": "Magdagdag ng Petsa",
+      "date": "Petsa",
+      "type": "Uri ng Okasyon",
+      "label": "Pangalan",
+      "labelPlaceholder": "hal., Sweldo, Araw ni Bonifacio",
+      "types": {
+        "payday": "Sweldo (+20%)",
+        "holiday": "Holiday (+30%)",
+        "special": "Espesyal na Araw (+25%)"
+      },
+      "added": "Naidagdag ang okasyon sa kalendaryo.",
+      "deleted": "Natanggal ang okasyon.",
+      "deleteConfirm": "Tanggalin ang \"{label}\"?"
+    },
+    "thresholds": {
+      "min": "Min",
+      "max": "Max",
+      "safety": "Safety Stock",
+      "leadTime": "Lead Time (araw)",
+      "packSize": "Laki ng Pack",
+      "saved": "Na-save ang limit para sa {ingredient}.",
+      "deleteIngredient": "Tanggalin ang Sangkap",
+      "deleteConfirm": "Tanggalin ang {ingredient}? Mawawala ito sa aktibong listahan."
+    },
+    "products": {
+      "addProduct": "Magdagdag ng Produkto",
+      "name": "Pangalan ng Produkto",
+      "batchSize": "Laki ng Batch (pcs)",
+      "price": "Presyo (₱)",
+      "added": "Naidagdag ang produktong \"{name}\".",
+      "updated": "Na-update ang produktong \"{name}\"."
+    }
+  },
+  "retrain": {
+    "title": "I-retrain ang Forecast Model",
+    "subtitle": "Para sa May-ari lang (kunwaring proseso)",
+    "lastTrained": "Huling ni-retrain",
+    "currentAccuracy": "Kasalukuyang Katumpakan (WAPE)",
+    "dataDays": "Mga araw ng datos ng benta",
+    "daysCount": "{count} araw",
+    "retrainBtn": "I-retrain Ngayon",
+    "retraining": "Nire-retrain...",
+    "stages": {
+      "cleaning": "Nililinis ang datos...",
+      "learning": "Pinag-aaralan ang pattern...",
+      "validating": "Sinusuri ang katumpakan..."
+    },
+    "beforeAfter": "Bago vs Pagkatapos",
+    "before": "Bago",
+    "after": "Pagkatapos",
+    "blockedTitle": "Hindi ma-retrain (< 14 araw ng datos)",
+    "blockedBody": "Kailangan ng hindi bababa sa 14 araw ng benta bago mag-retrain. Meron ngayon: {count} araw.",
+    "successToast": "Tapos na ang retrain! Tumaas sa {after}% ang katumpakan."
+  },
+  "users": {
+    "title": "Pamahalaan ang mga User",
+    "addUser": "Magdagdag ng User",
+    "name": "Buong Pangalan",
+    "username": "Username",
+    "password": "Password",
+    "role": "Tungkulin",
+    "deactivate": "I-deactivate",
+    "reactivate": "I-activate ulit",
+    "deactivateTitle": "I-deactivate ang User?",
+    "deactivateBody": "Hindi na makakapag-login si {name} (@{username}).",
+    "cannotDeactivateSelf": "Hindi mo maaaring i-deactivate ang sarili mong admin account.",
+    "added": "Nagawa ang user @{username}.",
+    "updated": "Na-update ang user @{username}.",
+    "deactivated": "Na-deactivate si @{username}.",
+    "reactivated": "Aktibo na ulit si @{username}."
+  },
+  "audit": {
+    "title": "Audit Log",
+    "subtitle": "Lahat ng pagbabago sa NStock ay nakatala rito",
+    "filterUser": "Salain ayon sa user",
+    "filterAction": "Salain ayon sa aksyon",
+    "empty": "Walang nakitang tala para sa filter na ito."
+  },
+  "notifications": {
+    "title": "Mga Abiso",
+    "empty": "Nabasa mo na lahat!"
+  },
+  "errors": {
+    "required": "Kailangan punan ito.",
+    "numeric": "Pakilagay ng tamang numero.",
+    "noNegative": "Hindi pwedeng negatibo.",
+    "positive": "Dapat higit sa 0.",
+    "maxVal": "Hindi pwedeng lumampas sa {max}.",
+    "minVal": "Dapat hindi bababa sa {min}.",
+    "minLessMax": "Dapat mas mababa ang Min kaysa Max.",
+    "uniqueUsername": "Ginagamit na ang username na iyan.",
+    "passwordStrength": "Kailangan 8+ karakter na may malaki, maliit, numero, at simbolo.",
+    "noPermissionTitle": "Walang Pahintulot",
+    "noPermissionBody": "Ang tungkulin mo ({role}) ay walang access sa pahinang ito.",
+    "goHome": "Bumalik sa dashboard",
+    "notFoundTitle": "Hindi Nakita ang Pahina",
+    "notFoundBody": "Hindi mahanap ang screen na ito sa NStock."
+  },
+  "proto": {
+    "button": "Prototype tools",
+    "title": "Mga Kontrol sa Demo",
+    "subtitle": "Subukan ang mga error at sitwasyon nang live",
+    "offline": "Kunwaring offline",
+    "serverError": "Kunwaring server 500 error",
+    "timeout": "Kunwaring timeout",
+    "slowNetwork": "Mabagal na internet (2.5s)",
+    "insufficientData": "Kunwaring <14 araw ng datos",
+    "posFailMode": "Ugali ng POS Sync",
+    "posRandom": "Random",
+    "posFail": "Laging bigo",
+    "posSucceed": "Laging tagumpay",
+    "jumpDate": "Laktawan ang petsa +1 araw",
+    "currentSimDate": "Petsa sa demo: {date}",
+    "triggerSession": "Subukan ang 30s session warning",
+    "resetData": "I-reset ang demo data",
+    "resetToast": "Naibalik na sa simula ang demo data."
+  }
+}

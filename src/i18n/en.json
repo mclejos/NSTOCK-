@@ -1,0 +1,441 @@
+{
+  "app": {
+    "name": "NStock",
+    "branch": "Your Daily Bread — The Grove",
+    "prototypeRibbon": "Prototype: simulated data",
+    "decisionSupport": "Decision-support only — no automatic supplier orders.",
+    "loading": "Loading...",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "save": "Save",
+    "saving": "Saving...",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "close": "Close",
+    "back": "Back",
+    "search": "Search",
+    "filter": "Filter",
+    "all": "All",
+    "today": "Today",
+    "logout": "Log out",
+    "noData": "No data available yet.",
+    "comingSoon": "Coming in full version"
+  },
+  "nav": {
+    "dashboard": "Home",
+    "forecast": "Forecast",
+    "reorder": "Reorder",
+    "stock": "Stock",
+    "upload": "Upload",
+    "alerts": "Alerts",
+    "report": "Report",
+    "settings": "Settings",
+    "more": "More",
+    "retrain": "Retrain Model",
+    "users": "Manage Users",
+    "audit": "Audit Log"
+  },
+  "roles": {
+    "admin": "Owner (Admin)",
+    "manager": "Manager",
+    "staff": "Cafe Staff"
+  },
+  "status": {
+    "low": "Low",
+    "normal": "Normal",
+    "high": "High",
+    "projectedLow": "Projected to run low",
+    "pending": "Pending",
+    "approved": "Approved",
+    "edited": "Edited",
+    "dismissed": "Dismissed",
+    "active": "Active",
+    "inactive": "Deactivated"
+  },
+  "confidence": {
+    "high": "High confidence",
+    "medium": "Medium confidence",
+    "low": "Low confidence"
+  },
+  "weather": {
+    "label": "Weather",
+    "sunny": "Sunny",
+    "cloudy": "Cloudy",
+    "rainy": "Rainy (+10%)"
+  },
+  "login": {
+    "title": "Welcome to NStock",
+    "subtitle": "Explainable inventory forecasting for Your Daily Bread, The Grove",
+    "username": "Username",
+    "password": "Password",
+    "usernamePlaceholder": "Enter username",
+    "passwordPlaceholder": "Enter password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "signIn": "Sign In",
+    "signingIn": "Signing in...",
+    "demoAccounts": "Tap a demo account to fill:",
+    "deactivatedChip": "deactivated (test error)",
+    "errors": {
+      "emptyFields": "Please enter both username and password.",
+      "invalidCredentials": "Incorrect username or password. {remaining} attempt(s) left before lockout.",
+      "deactivated": "This account has been deactivated. Please contact the bakery owner.",
+      "lockedOut": "Too many failed attempts. Please wait {seconds}s before trying again."
+    }
+  },
+  "session": {
+    "warningTitle": "Still there?",
+    "warningBody": "For security, you will be signed out in {seconds} seconds due to inactivity.",
+    "staySignedIn": "Stay signed in",
+    "signOutNow": "Sign out now",
+    "expiredToast": "You were signed out due to inactivity."
+  },
+  "network": {
+    "offlineBanner": "You are offline. Changes will queue and sync when back online.",
+    "queuedCount": "{count} change(s) waiting to sync",
+    "syncedToast": "Back online! Synced {count} queued change(s).",
+    "cantReachTitle": "Can't reach server",
+    "cantReachBody": "We couldn't connect to NStock right now. Check your connection or try again.",
+    "serverError": "Server error (500). Your change was not saved and was rolled back.",
+    "timeoutError": "Request timed out. Please retry.",
+    "queuedSaveToast": "Saved offline — will sync when back online."
+  },
+  "dashboard": {
+    "greeting": "Hello, {name}",
+    "admin": {
+      "title": "Owner Overview",
+      "lowStockKpi": "Low-Stock Items",
+      "accuracyKpi": "Forecast Accuracy",
+      "wasteKpi": "Waste (7d)",
+      "usersKpi": "Active Users",
+      "stockSummary": "Ingredient Stock Summary",
+      "adminShortcuts": "Owner Tools",
+      "retrainDesc": "Check WAPE accuracy & update patterns",
+      "usersDesc": "Add staff, change roles, deactivate",
+      "auditDesc": "Review every change made in NStock"
+    },
+    "manager": {
+      "title": "Manager Dashboard",
+      "bakingPlan": "Today's Baking Plan",
+      "ingredientStatus": "Ingredient Status",
+      "topAlerts": "Top Alerts",
+      "bestSellers": "Best Sellers (7d)",
+      "slowMovers": "Slow Movers (7d)",
+      "forecastVsActual": "Forecast vs Actual (14d)",
+      "viewAllAlerts": "View all alerts",
+      "pcs": "pcs",
+      "batches": "{count} batches"
+    },
+    "staff": {
+      "title": "Cafe Staff Home",
+      "quickActions": "Quick Actions",
+      "recordStock": "Record Stock & Leftovers",
+      "recordStockDesc": "Log counts, unsold bread, or deliveries",
+      "uploadSales": "Upload Sales Report",
+      "uploadSalesDesc": "Import daily CSV or sync from POS",
+      "viewAlerts": "View Low-Stock Alerts",
+      "viewAlertsDesc": "Check items running low today",
+      "bakingPlanReadOnly": "Today's Baking Plan (Read-only)"
+    }
+  },
+  "forecast": {
+    "title": "Ingredient Forecast",
+    "subtitle": "7-day demand & explainable reasons",
+    "selectIngredient": "Select ingredient",
+    "disclaimer": "Forecasts are estimates, not guarantees.",
+    "chartTitle": "7-Day Projected Need ({unit})",
+    "dailyTableTitle": "Daily Need Breakdown",
+    "colDate": "Date",
+    "colNeed": "Need",
+    "colProjected": "End Stock",
+    "colFactors": "Active Factors",
+    "whyTitle": "Why this forecast?",
+    "stockMathLabel": "Stock math",
+    "stockMathValue": "Stock {stock} {unit} (+{incoming} incoming), need {need} {unit} through {day}.",
+    "noStockOut": "Current stock ({stock} {unit}) covers the next 7 days.",
+    "orderAdvice": "Order {packs} {packLabel}(s) ({qty} {unit}) of {ingredient} by {buyBy} because {reasons}, and current stock lasts only until {stockOutDay}.",
+    "healthyAdvice": "{ingredient} stock looks healthy for the next 7 days. Active factors: {reasons}.",
+    "normalDemand": "sales follow the normal weekly pattern",
+    "factors": {
+      "payday": "Payday +{pct}%",
+      "weekend": "Weekend +{pct}%",
+      "holiday": "Holiday +{pct}%",
+      "special": "Special Event +{pct}%",
+      "rainy": "Rain +{pct}%"
+    },
+    "notEnoughDataTitle": "Not enough sales history",
+    "notEnoughDataBody": "NStock needs at least 14 days of sales data to generate reliable forecasts. Upload past daily sales reports or sync from POS to unlock forecasting.",
+    "goToUpload": "Upload Sales Report",
+    "lowConfidenceWarning": "Low confidence: limited history, missing days, or recent upload errors. Double-check quantities before ordering."
+  },
+  "reorder": {
+    "title": "Reorder List",
+    "subtitle": "Review and decide — NStock never auto-orders.",
+    "emptyTitle": "All stocked up!",
+    "emptyBody": "No ingredients need reordering right now based on current stock and 7-day demand.",
+    "suggestedQty": "Suggested order",
+    "buyBy": "Buy by",
+    "estCost": "Est. cost",
+    "approve": "Approve",
+    "edit": "Edit",
+    "dismiss": "Dismiss",
+    "approveTitle": "Approve Reorder?",
+    "approveBody": "Confirm approving {qty} {unit} ({packs} {packLabel}) of {ingredient} by {buyBy}? Remember to place the actual order with your supplier.",
+    "editTitle": "Edit Reorder",
+    "editQtyLabel": "Quantity ({unit})",
+    "editDateLabel": "Buy-by date",
+    "dismissTitle": "Dismiss Recommendation",
+    "dismissBody": "Tell us why you're skipping {ingredient} so it's logged for review.",
+    "dismissReasonLabel": "Reason for dismissing",
+    "dismissReasonPlaceholder": "e.g., Bought from local market, Promo paused",
+    "dismissedReason": "Dismissed: {reason}",
+    "toasts": {
+      "approved": "Reorder approved for {ingredient}.",
+      "edited": "Reorder updated for {ingredient}.",
+      "dismissed": "Reorder dismissed for {ingredient}."
+    }
+  },
+  "stock": {
+    "title": "Stock & Leftovers",
+    "tabs": {
+      "count": "Count",
+      "leftovers": "Leftovers & Waste",
+      "deliveries": "Deliveries"
+    },
+    "count": {
+      "selectIngredient": "Ingredient",
+      "systemStock": "System stock",
+      "newCount": "Actual count ({unit})",
+      "reason": "Reason for difference",
+      "reasonPlaceholder": "e.g., Physical recount, spillage, unlogged batch",
+      "submit": "Update Stock Count",
+      "varianceTitle": "Large Stock Difference ({pct}%)",
+      "varianceBody": "Your count ({newVal} {unit}) differs from system stock ({oldVal} {unit}) by more than 30%. Please confirm this adjustment and ensure a clear reason is recorded.",
+      "eggDecimalWarn": "Eggs are usually counted in whole pieces. Please double-check fractional values.",
+      "success": "Stock count updated for {ingredient}."
+    },
+    "leftovers": {
+      "product": "Product",
+      "qty": "Quantity (pcs)",
+      "date": "Date",
+      "reason": "Reason",
+      "reasons": {
+        "unsold": "Unsold at closing",
+        "burnt": "Burnt / overbaked",
+        "expired": "Expired / stale",
+        "dropped": "Dropped / damaged"
+      },
+      "submit": "Record Leftovers",
+      "recentTitle": "Recent Leftovers & Waste",
+      "success": "Recorded {qty} pcs leftover {product}."
+    },
+    "deliveries": {
+      "ingredient": "Ingredient",
+      "qty": "Quantity delivered ({unit})",
+      "date": "Delivery date",
+      "supplier": "Supplier (optional)",
+      "supplierPlaceholder": "e.g., Manila Flour Mills",
+      "submit": "Record Delivery",
+      "recentTitle": "Recent & Incoming Deliveries",
+      "success": "Recorded delivery of {qty} {unit} {ingredient}."
+    }
+  },
+  "upload": {
+    "title": "Upload Sales Report",
+    "subtitle": "Import daily POS CSV or run a simulated POS sync",
+    "posSyncTitle": "Quick POS Sync",
+    "posSyncDesc": "Pull today's sales directly from The Grove POS terminal.",
+    "posSyncBtn": "Sync from POS",
+    "posSyncing": "Connecting to POS...",
+    "posSyncSuccess": "Synced {count} sales records from POS.",
+    "posSyncFailed": "Could not connect to POS terminal. Please upload the CSV sales report instead.",
+    "dropzoneTitle": "Tap to choose a CSV file",
+    "dropzoneHint": "Columns: date, product, qty · Max 2 MB",
+    "downloadSample": "Download valid sample CSV",
+    "downloadBroken": "Download broken sample CSV (demo)",
+    "previewTitle": "Import Preview",
+    "validRows": "{count} valid row(s)",
+    "errorRows": "{count} row(s) with errors",
+    "rowNum": "Row",
+    "errorCol": "Issue",
+    "confirmImport": "Confirm Import ({count} rows)",
+    "importValidOnly": "Import Valid Rows Only ({count})",
+    "importSuccess": "Imported {count} sales rows successfully.",
+    "errors": {
+      "wrongType": "Invalid file type. Please upload a .csv file.",
+      "emptyFile": "This CSV file is empty.",
+      "tooLarge": "File exceeds the 2 MB limit.",
+      "missingColumns": "Missing required columns: {cols}. Expected: date, product, qty.",
+      "badDate": "Invalid date format (use YYYY-MM-DD).",
+      "badQty": "Quantity must be a non-negative whole number.",
+      "unknownProduct": "Unknown product \"{name}\".",
+      "duplicateRow": "Duplicate entry for {date} and {product}."
+    }
+  },
+  "alerts": {
+    "title": "Low-Stock Alerts",
+    "markAllRead": "Mark all read",
+    "markRead": "Mark read",
+    "emptyTitle": "No alerts match this filter",
+    "emptyBody": "Everything looks calm in the kitchen.",
+    "filters": {
+      "all": "All",
+      "low_now": "Low Now",
+      "projected_low": "Projected Low",
+      "excess": "Excess"
+    },
+    "messages": {
+      "lowNow": "{ingredient} is low now ({stock} {unit}, min {min} {unit}).",
+      "projectedLow": "{ingredient} is projected to run low by {day} (need {need} {unit}).",
+      "excess": "{ingredient} has excess stock ({stock} {unit}, max {max} {unit})."
+    }
+  },
+  "report": {
+    "title": "Daily Report",
+    "selectDate": "Report date",
+    "exportBtn": "Export PDF / CSV",
+    "exportToast": "Coming in full version — report export will download PDF/CSV.",
+    "salesByProduct": "Sales by Product",
+    "totalRevenue": "Est. Sales Total",
+    "leftoversWaste": "Leftovers & Waste",
+    "stockStatuses": "Ingredient Stock Statuses",
+    "alertsTriggered": "Active Alerts",
+    "forecastAccuracy": "Forecast vs Actual Accuracy",
+    "noSalesForDate": "No sales recorded on this date.",
+    "noLeftoversForDate": "No leftovers or waste recorded on this date."
+  },
+  "settings": {
+    "title": "Bakery Settings",
+    "tabs": {
+      "recipes": "Recipes",
+      "events": "Paydays & Holidays",
+      "thresholds": "Thresholds",
+      "products": "Products"
+    },
+    "recipes": {
+      "selectProduct": "Product",
+      "yieldLabel": "Batch yield (pcs)",
+      "qtyPerUnit": "Qty per unit ({unit})",
+      "saved": "Recipe updated for {product}."
+    },
+    "events": {
+      "addEvent": "Add Calendar Event",
+      "date": "Date",
+      "type": "Event Type",
+      "label": "Label",
+      "labelPlaceholder": "e.g., Mid-month Payday, Bonifacio Day",
+      "types": {
+        "payday": "Payday (+20%)",
+        "holiday": "Holiday (+30%)",
+        "special": "Special Event (+25%)"
+      },
+      "added": "Calendar event added.",
+      "deleted": "Calendar event removed.",
+      "deleteConfirm": "Delete event \"{label}\"?"
+    },
+    "thresholds": {
+      "min": "Min",
+      "max": "Max",
+      "safety": "Safety Stock",
+      "leadTime": "Lead Time (days)",
+      "packSize": "Pack Size",
+      "saved": "Thresholds saved for {ingredient}.",
+      "deleteIngredient": "Delete Ingredient",
+      "deleteConfirm": "Delete {ingredient}? This removes it from active tracking."
+    },
+    "products": {
+      "addProduct": "Add Product",
+      "name": "Product Name",
+      "batchSize": "Batch Size (pcs)",
+      "price": "Price (₱)",
+      "added": "Product \"{name}\" added.",
+      "updated": "Product \"{name}\" updated."
+    }
+  },
+  "retrain": {
+    "title": "Retrain Forecast Model",
+    "subtitle": "Owner-only pattern calibration (simulated)",
+    "lastTrained": "Last trained",
+    "currentAccuracy": "Current Accuracy (WAPE)",
+    "dataDays": "Sales history available",
+    "daysCount": "{count} days",
+    "retrainBtn": "Retrain Now",
+    "retraining": "Retraining...",
+    "stages": {
+      "cleaning": "Cleaning data...",
+      "learning": "Learning patterns...",
+      "validating": "Validating accuracy..."
+    },
+    "beforeAfter": "Before vs After Accuracy",
+    "before": "Before",
+    "after": "After",
+    "blockedTitle": "Retraining blocked (< 14 days of data)",
+    "blockedBody": "At least 14 days of sales history are required before retraining. Currently available: {count} day(s).",
+    "successToast": "Model retrained! Accuracy updated to {after}%."
+  },
+  "users": {
+    "title": "Manage Users",
+    "addUser": "Add User",
+    "name": "Full Name",
+    "username": "Username",
+    "password": "Password",
+    "role": "Role",
+    "deactivate": "Deactivate",
+    "reactivate": "Reactivate",
+    "deactivateTitle": "Deactivate User?",
+    "deactivateBody": "{name} (@{username}) will no longer be able to sign in.",
+    "cannotDeactivateSelf": "You cannot deactivate your own admin account.",
+    "added": "User @{username} created.",
+    "updated": "User @{username} updated.",
+    "deactivated": "User @{username} deactivated.",
+    "reactivated": "User @{username} reactivated."
+  },
+  "audit": {
+    "title": "Audit Log",
+    "subtitle": "Every state change in NStock is tracked here",
+    "filterUser": "Filter by user",
+    "filterAction": "Filter by action",
+    "empty": "No audit entries match these filters."
+  },
+  "notifications": {
+    "title": "Notifications",
+    "empty": "You're all caught up!"
+  },
+  "errors": {
+    "required": "This field is required.",
+    "numeric": "Please enter a valid number.",
+    "noNegative": "Value cannot be negative.",
+    "positive": "Value must be greater than 0.",
+    "maxVal": "Value cannot exceed {max}.",
+    "minVal": "Value must be at least {min}.",
+    "minLessMax": "Min stock must be less than Max stock.",
+    "uniqueUsername": "That username is already taken.",
+    "passwordStrength": "Password must be 8+ chars with uppercase, lowercase, number, and symbol.",
+    "noPermissionTitle": "No Permission",
+    "noPermissionBody": "Your role ({role}) does not have access to this screen.",
+    "goHome": "Go to my dashboard",
+    "notFoundTitle": "Page Not Found",
+    "notFoundBody": "We couldn't find that screen in NStock."
+  },
+  "proto": {
+    "button": "Prototype tools",
+    "title": "Prototype Controls",
+    "subtitle": "Trigger live error & demo states",
+    "offline": "Simulate offline",
+    "serverError": "Simulate server 500 error",
+    "timeout": "Simulate request timeout",
+    "slowNetwork": "Slow network (2.5s)",
+    "insufficientData": "Simulate <14 days data",
+    "posFailMode": "POS Sync behavior",
+    "posRandom": "Random",
+    "posFail": "Always fail",
+    "posSucceed": "Always succeed",
+    "jumpDate": "Jump date +1 day",
+    "currentSimDate": "Simulated date: {date}",
+    "triggerSession": "Trigger 30s session warning",
+    "resetData": "Reset demo data",
+    "resetToast": "Demo data reset to initial state."
+  }
+}

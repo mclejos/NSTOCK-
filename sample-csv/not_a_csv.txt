@@ -1,0 +1,1 @@
+This is a plain text file used to demonstrate the invalid file type check in NStock.
